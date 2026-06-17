@@ -1,4 +1,4 @@
-# WebApp_1
+# WEB APP PROJECT
 A project to learn how to build a project
 # AI Career Assistant
 
